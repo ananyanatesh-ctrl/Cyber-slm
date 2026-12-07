@@ -1,0 +1,4 @@
+scikit-learn
+pypdf
+requests
+gradio>=4.0

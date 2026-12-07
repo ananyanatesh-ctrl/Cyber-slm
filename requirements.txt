@@ -1,0 +1,9 @@
+torch
+transformers>=4.44
+peft>=0.12
+datasets
+accelerate
+gradio>=4.0
+requests
+rouge-score
+bitsandbytes   # optional: 4-bit quantized inference (QUANT=4bit), needs a CUDA GPU
