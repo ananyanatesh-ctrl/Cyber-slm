@@ -1,0 +1,6 @@
+models/
+data/raw/corpus.jsonl
+*.safetensors
+__pycache__/
+app.log
+exports/
